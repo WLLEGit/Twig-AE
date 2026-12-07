@@ -1,0 +1,14 @@
+{
+  "upstream": "https://github.com/sgl-project/sglang.git",
+  "base_commit": "5a15cde858ea09b77116212a39356f2fc51b8584",
+  "source_commit": "2a0c16896735a87961d4a31936b0ebe200f5c6d9",
+  "patch_sha256": "83d2b5b7edf545c8574639631b18420c84603098e6c2fd78fd5fb9c595285fc0",
+  "patched_paths": [
+    "python",
+    "sgl-kernel"
+  ],
+  "expected_objects": {
+    "python": "983656508b07a46dc08263f24379f1ef6a8c3fc1",
+    "sgl-kernel": "9d6b0afd6fabc8f5d641334410d7888968dfcd25"
+  }
+}
